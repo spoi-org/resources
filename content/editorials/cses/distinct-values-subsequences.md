@@ -21,7 +21,7 @@ For the array {1, 3, 5, 2, 9, 3, 2}
 
 The frequency table stores:
 
-|   |   |
+| Key | Value |
 | --- | --- |
 | 1 | 1 |
 | 2 | 2 |
