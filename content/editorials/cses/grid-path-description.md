@@ -23,9 +23,23 @@ While you could implement this easily, this will be too slow. Hence, you need to
 1. If a path gets stopped by a wall and has the option to move left or right along the wall, then the grid will get split into 2 regions, and you can't cover all cells in both regions. Hence you must backtrack
 1. The extension to the previous point is that if a path get's stopped by cells previously visited and have to option to move left or right along the visited cells, the grid will again get split into 2 regions. Hence you must backtrack.
 
-2 regions fromed by getting stopped at a wall
+<figure>
+  <img
+    src="/cses/grid-path-wall.svg"
+    alt="7x7 grid where a path stopped at the right wall splits the unvisited cells into two regions"
+    style="display:block; width:100%; max-width:280px; height:auto; margin:0 auto;"
+  >
+  <figcaption style="text-align:center;">2 regions formed by getting stopped at a wall</figcaption>
+</figure>
 
-2 regions form by getting stopped by previously visited cells
+<figure>
+  <img
+    src="/cses/grid-path-visited.svg"
+    alt="7x7 grid where a path stopped by previously visited cells splits the unvisited cells into two regions"
+    style="display:block; width:100%; max-width:280px; height:auto; margin:0 auto;"
+  >
+  <figcaption style="text-align:center;">2 regions formed by getting stopped by previously visited cells</figcaption>
+</figure>
 
 *Code:*
 
