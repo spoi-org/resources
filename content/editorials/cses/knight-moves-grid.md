@@ -24,6 +24,14 @@ Finally, the grid of minimum move counts is printed.
 
 A visual understanding of the algorithm can be found in the image below:
 
+<figure>
+  <img
+    src="/cses/knight-moves-grid.svg"
+    alt="Chessboard with arrows showing knight moves spreading out from the top-left corner"
+    style="display:block; width:100%; max-width:400px; height:auto; margin:0 auto;"
+  >
+</figure>
+
 You move from the knight to all unvisited grid that are a knight move away. This approach guarantees the shortest path to any cell.
 
 The code does use a data structure called a queue, which you may be unfamiliar with. See @queue for what a queue is.
