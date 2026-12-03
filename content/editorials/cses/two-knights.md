@@ -29,7 +29,14 @@ Now we subtract the number of placements where the two knights attack each other
 
 The key insight is that *two knights that attack each other always fit inside a $2 \times 3$ or $3 \times 2$ rectangle*. Within each such rectangle, there are exactly *2 pairs* of squares that attack each other (the two diagonal corners of the "L").
 
-The 2 pairs of same coloured knights attack each other from the corners.
+<figure>
+  <img
+    src="/cses/two-knights.svg"
+    alt="Two knight-attack pairs in a 2x3 and a 3x2 rectangle"
+    style="display:block; width:100%; max-width:360px; height:auto; margin:0 auto;"
+  >
+  <figcaption style="text-align:center;">The 2 pairs of same coloured knights attack each other from the corners.</figcaption>
+</figure>
 
 *Step 3: Count the rectangles*
 
