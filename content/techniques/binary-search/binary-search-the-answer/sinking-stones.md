@@ -2,6 +2,8 @@
 date: '2026-05-25T21:48:47Z'
 draft: false
 title: 'ZCO: Sinking Stones'
+aliases:
+  - /editorials/zco/sinking-stones/
 editorial:
   platform: "ZCO"
   name: "Sinking Stones"
