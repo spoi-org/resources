@@ -10,7 +10,7 @@ editorial:
 
 ## Abridged problem statement
 
-> Given an array $a$ of size $n$ (with $1\ \le a[i] \le 10^9$), find separately, for each subarray length $l \in [1, n]$, the sum of the maximum element in all subarrays of length $l$.
+> Given an array $a$ of size $n$ (with $0\ \le a[i] \le 10^9$), find separately, for each subarray length $l \in [1, n]$, the sum of the maximum element in all subarrays of length $l$.
 
 ## Very naive brute force
 
