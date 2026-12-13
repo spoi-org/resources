@@ -385,3 +385,66 @@ int main() {
 ```
 
 The time complexity of this solution is $\mathcal{O}(n)$.
+
+## Bonus (very short solution!)
+
+*Thanks to sremiora for telling me about this solution!*
+
+Let us observe what happens when we take the prefix sum of an array twice:
+
+$$
+[1,0,0,0,0] \to [1,1,1,1,1] \to [1,2,3,4,5]
+$$
+
+What if we instead started with the following array?
+
+$$
+[1,0,-1,0,0] \to [1,1,0,0,0] \to [1,2,2,2,2]
+$$
+
+Notice how taking the prefix sum once gives us an array that describes how much the resulting array will increase at each index when we take the prefix sum again. We can think of this intermediate array as an array of slopes.
+
+Thus, the original array describes how these slopes change. In our second example, the slope initially increases by $1$ at index $1$, and then decreases by $1$ at index $3$. Consequently, the resulting array increases linearly until index $2$, after which it remains constant.
+
+This gives us a very powerful way of constructing piecewise linear functions: instead of describing the function itself, we can simply describe where and by how much its slope changes.
+
+Recall the trapezoid figure from before. The slope changes from $0$ to $1$ at $x=0$, from $1$ to $0$ at $x=\min(L,R)$, from $0$ to $-1$ at $x=\max(L,R)$, and back to $0$ from $-1$ at $x=L+R$. Using this observation, we can replace all of our earlier range updates with just four point updates.
+
+Better yet, we can compute both the left and right boundaries in a single monotonic stack traversal with a nice trick, and if we do this, we obtain extremely concise code:
+
+```cpp
+#include <bits/stdc++.h>
+
+using namespace std;
+
+int main() {
+  int n;
+  cin >> n;
+  vector<int64_t> a(n), d(n + 3);
+  for (int64_t &i : a) {
+    cin >> i;
+  }
+
+  vector<int> stk = {-1};
+  for (int i = 0; i <= n; ++i) {
+    while (stk.back() != -1 && (i == n || a[stk.back()] < a[i])) {
+      int j = stk.back();
+      stk.pop_back();
+      d[1] += a[j];
+      d[j - stk.back() + 1] -= a[j];
+      d[i - j + 1] -= a[j];
+      d[i - stk.back() + 1] += a[j];
+    }
+    stk.push_back(i);
+  }
+
+  partial_sum(d.begin(), d.end(), d.begin());
+  partial_sum(d.begin(), d.end(), d.begin());
+  for (int i = 1; i <= n; ++i) {
+    cout << d[i] << ' ';
+  }
+  cout << '\n';
+}
+```
+
+The time complexity of this solution is also $\mathcal{O}(n)$!
