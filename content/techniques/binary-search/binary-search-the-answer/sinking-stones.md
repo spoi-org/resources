@@ -126,9 +126,10 @@ int main() {
   for (int &i : x) {
     cin >> i;
   }
-  for (int &i : s) {
-    cin >> i;
+  for (int i = 1; i < n; ++i) {
+    cin >> s[i];
   }
+  s[0] = s[n - 1] = numeric_limits<int>::max();
 
   auto check = [&](int d) {
     int i = 0, ptr = 1;

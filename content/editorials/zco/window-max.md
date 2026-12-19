@@ -418,32 +418,36 @@ Better yet, we can compute both the left and right boundaries in a single monoto
 using namespace std;
 
 int main() {
-  int n;
-  cin >> n;
-  vector<int64_t> a(n), d(n + 3);
-  for (int64_t &i : a) {
-    cin >> i;
-  }
-
-  vector<int> stk = {-1};
-  for (int i = 0; i <= n; ++i) {
-    while (stk.back() != -1 && (i == n || a[stk.back()] < a[i])) {
-      int j = stk.back();
-      stk.pop_back();
-      d[1] += a[j];
-      d[j - stk.back() + 1] -= a[j];
-      d[i - j + 1] -= a[j];
-      d[i - stk.back() + 1] += a[j];
+  int t;
+  cin >> t;
+  while (t--) {
+    int n;
+    cin >> n;
+    vector<int64_t> a(n), d(n + 3);
+    for (int64_t &i : a) {
+      cin >> i;
     }
-    stk.push_back(i);
-  }
 
-  partial_sum(d.begin(), d.end(), d.begin());
-  partial_sum(d.begin(), d.end(), d.begin());
-  for (int i = 1; i <= n; ++i) {
-    cout << d[i] << ' ';
+    vector<int> stk = {-1};
+    for (int i = 0; i <= n; ++i) {
+      while (stk.back() != -1 && (i == n || a[stk.back()] < a[i])) {
+        int j = stk.back();
+        stk.pop_back();
+        d[1] += a[j];
+        d[j - stk.back() + 1] -= a[j];
+        d[i - j + 1] -= a[j];
+        d[i - stk.back() + 1] += a[j];
+      }
+      stk.push_back(i);
+    }
+
+    partial_sum(d.begin(), d.end(), d.begin());
+    partial_sum(d.begin(), d.end(), d.begin());
+    for (int i = 1; i <= n; ++i) {
+      cout << d[i] << ' ';
+    }
+    cout << '\n';
   }
-  cout << '\n';
 }
 ```
 
