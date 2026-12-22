@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-permutations" >}}
 
-*Solution:*
+**Solution:**
 
 The trick we exploit here is to first print all the numbers up to n of one parity (odd or even), and then print all the numbers of the opposite parity. This is because the difference between consecutive odd or even numbers is always greater than 1.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

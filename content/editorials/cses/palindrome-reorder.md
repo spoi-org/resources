@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-palindrome-reorder" >}}
 
-*Solution:*
+**Solution:**
 
 We start by counting the frequency of each letter. If there is an even number of characters, odd frequencies are not allowed, since a palindrome would be impossible. If there is an odd number of characters, only one letter with an odd frequency is allowed, as it can be placed in the center (for example, “aba”). Otherwise, the program builds the palindrome by placing characters symmetrically from both ends and putting any leftover odd-frequency character in the middle. The final constructed string is then printed, completing the rearrangement.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

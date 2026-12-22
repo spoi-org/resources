@@ -9,13 +9,13 @@ editorial:
 
 {{< problem "cses-distinct-values-subsequences" >}}
 
-*Solution:*
+**Solution:**
 
 For each distinct value with `occ` occurrences, we have `(occ + 1)` choices: exclude it (0 copies) or choose 1 of the `occ` identical copies to include.
 Multiplying choices for all distinct numbers gives total possible combinations including the empty subsequence.
 Subtract 1 to remove the empty subsequence case, leaving the count of all distinct-value subsequences.
 
-*Example:*
+**Example:**
 
 For the array {1, 3, 5, 2, 9, 3, 2}
 
@@ -31,15 +31,15 @@ The frequency table stores:
 
 The number of distinct value subsequences is:
 
-$
-&= (1 + 1) dot (2 + 1) dot (2 + 1) dot (1 + 1) dot (1 + 1)
-
-&= 2 dot 3 dot 3 dot 2 dot 2
-
+$$
+\begin{aligned}
+&= (1 + 1) \cdot (2 + 1) \cdot (2 + 1) \cdot (1 + 1) \cdot (1 + 1) \\
+&= 2 \cdot 3 \cdot 3 \cdot 2 \cdot 2 \\
 &= 72
-$
+\end{aligned}
+$$
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

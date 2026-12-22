@@ -9,7 +9,7 @@ editorial:
 
 {{< problem "cses-grid-coloring-i" >}}
 
-*Solution:*
+**Solution:**
 
 Observe that there are a maximum of 3 colours which we can't use for the current cell in our `ans` grid:
 
@@ -19,7 +19,7 @@ Observe that there are a maximum of 3 colours which we can't use for the current
 
 Now, we can assign the first available color to the `ans` grid because there will always be at least 1 valid colour. We can store a boolean array which marks all available colours `true` and then marks the illegal ones as `false`. Then assign the first `true` colour in the boolean array.
 
-*Code :*
+**Code :**
 
 ```cpp
 #include <bits/stdc++.h>

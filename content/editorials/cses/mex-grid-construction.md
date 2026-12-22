@@ -9,13 +9,13 @@ editorial:
 
 {{< problem "cses-mex-grid-construction" >}}
 
-*Solution:*
+**Solution:**
 
 We fill the grid row by row, left to right.
 For each cell, we collect all values already placed to its left in the same row and above it in the same column.
-The cell is assigned the *mex* (smallest non-negative integer not present in those values).
+The cell is assigned the **mex** (smallest non-negative integer not present in those values).
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

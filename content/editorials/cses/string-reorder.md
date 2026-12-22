@@ -9,7 +9,7 @@ editorial:
 
 {{< problem "cses-string-reorder" >}}
 
-*Intuitive Explanation* :
+**Intuitive Explanation** :
 
 The program rearranges a string so that no two adjacent characters are the same while keeping the result lexicographically smallest.
 It maintains a frequency array of remaining letters and builds the answer one character at a time.
@@ -21,7 +21,7 @@ Otherwise, the smallest lexicographically valid character different from the pre
 
 If at any point no valid choice exists, the program outputs -1
 
-*Code :*
+**Code :**
 
 ```cpp
 #include <bits/stdc++.h>

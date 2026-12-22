@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-playlist" >}}
 
-*Solution:*
+**Solution:**
 
 The trick is to slide a window across the array while keeping all its elements distinct. A set tracks which songs are currently inside the window: if the next song is already present, we shrink the window from the left until the duplicate disappears. Otherwise we extend the window to include it. As the window grows and shrinks, we keep updating the maximum length, which becomes the length of the longest playlist with all unique songs.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

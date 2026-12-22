@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-room-allocation" >}}
 
-*Solution:*
+**Solution:**
 
 We can sort the customers by arrival time. For each customer, we check if any previously used room has become free (i.e., its last guest departed before the current guest arrives). We use a multiset to efficiently track rooms by their end times: if a rooms end time is less than the current customers arrival time we reuse it; otherwise, we allocate a new room. This greedy choice is optimal because assigning an available room to the earliest arriving customer never leads to a worse solution than leaving it empty.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

@@ -9,13 +9,13 @@ editorial:
 
 {{< problem "cses-digit-queries" >}}
 
-*Solution*
+**Solution**
 
 The trick is to notice that numbers form blocks by digit-length: 1–9 (1-digit), 10–99 (2-digit), 100–999 (3-digit), and so on. Each block has a predictable number of digits (1-9 has 9 digits, 10-99 has 90×2 = 180 digits and so on), so the code keeps subtracting whole blocks until the target digit falls inside one specific block.
 
 Once the block is located, it directly computes which exact number contains the digit. This is achieved because the correct block has numbers of length $l$ . The number of places you have to jump ahead from the start is $(n-1)/l$. $n-1$ is used instead of $n$ because $n$ is one indexed but the jump amount is 0-indexed.
 
-Once the correct number has been identified, the correct digit in that number assuming the digits are 0-indexed from left right right is $n-1 mod l$. Once again we use $n-1$ because of 1-indexing.
+Once the correct number has been identified, the correct digit in that number assuming the digits are 0-indexed from left right right is $n-1 \bmod l$. Once again we use $n-1$ because of 1-indexing.
 
 *Code *
 
@@ -73,4 +73,4 @@ Find the digit:
 - Answer: `s[1] = '2'`
 
 Verification:
-The sequence is 123456789|10|11|12|13... $->$ position 15 is the 2nd digit of 12 = 2
+The sequence is 123456789|10|11|12|13... $\to $ position 15 is the 2nd digit of 12 = 2

@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-sliding-median" >}}
 
-*Explanation* :
+**Explanation** :
 
 Maintain two multisets: `low` holds the smaller half (including the median) and `high` holds the larger half. After each insert/remove we rebalance so that `low` is never smaller than `high` and differs by at most one element. The median is always the largest element of `low`.
 
-*Code :*
+**Code :**
 
 ```cpp
 #include <bits/stdc++.h>

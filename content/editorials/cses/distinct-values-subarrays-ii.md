@@ -9,15 +9,15 @@ editorial:
 
 {{< problem "cses-distinct-values-subarrays-ii" >}}
 
-*Hint*
+**Hint**
 
-If you've solved Distinct Values Subarrays (See @distvalsub), try using the same method but modifying it for the needs of this question.
+If you've solved Distinct Values Subarrays (See [Distinct Values Subarrays](/editorials/cses/distinct-values-subarrays/)), try using the same method but modifying it for the needs of this question.
 
-*Solution:*
+**Solution:**
 
 We can use a sliding window while storing the frequencies of every element in a `map`. When you expand the right end of the window, check to see if the number of distinct elements has gone up. If that number exceeds `k`, shrink the window from the left until the distinct elements are at most `k`. Increase the answer by the length of the window because that's how many subarrays have at most `k` distinct values ending at the right endpoint.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

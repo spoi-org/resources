@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-concert-tickets" >}}
 
-*Solution:*
+**Solution:**
 
-Store all ticket prices in a `multiset` (See @multiset) to keep them sorted and allow duplicates. Each customer gives an offer, and you use `upper_bound()` (See @lbub) to find the first price strictly greater than that offer, then step one step back to get the best affordable ticket. If such a ticket exists, print it and remove it; otherwise print –1. This algorithm neatly handles each request without iterating through the whole list.
+Store all ticket prices in a `multiset` (See [sets](/getting-started/built-in/set/)) to keep them sorted and allow duplicates. Each customer gives an offer, and you use `upper_bound()` (See [lower and upper bound](/techniques/binary-search/stl/)) to find the first price strictly greater than that offer, then step one step back to get the best affordable ticket. If such a ticket exists, print it and remove it; otherwise print –1. This algorithm neatly handles each request without iterating through the whole list.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

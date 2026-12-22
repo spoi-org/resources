@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-bit-strings" >}}
 
-*Solution:*
+**Solution:**
 
-Each of the n positions has 2 values it can be, either 0 or 1. The answer is going to be $underbrace(2 \times 2 \times 2 \times ... \times 2, n "\times")$ because its 2 values for each character. We compute the answer iteratively while taking remainders modulo $10^9+7$ to avoid overflow.
+Each of the n positions has 2 values it can be, either 0 or 1. The answer is going to be $underbrace(2 \times 2 \times 2 \times ... \times 2, n\ \text{times})$ because its 2 values for each character. We compute the answer iteratively while taking remainders modulo $10^9+7$ to avoid overflow.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

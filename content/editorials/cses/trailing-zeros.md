@@ -9,7 +9,7 @@ editorial:
 
 {{< problem "cses-trailing-zeros" >}}
 
-*Solution:*
+**Solution:**
 
 The problem asks for the number of trailing zeros in n factorial. A trailing zero occurs if a number contains a factor of 10. A factor of 10 contains a pair of 2 and 5. There will be excess number of 2s because they occur every other number vs 5s which only occur every 5th number. Therefore the number of 5s alone determine the number of zeros.
 
@@ -17,15 +17,15 @@ Each multiple of 5 (5, 10, 15, 20, 25…) contributes one 5. Each multiple of 25
 
 For example, take $n = 27$:
 
-- $floor(27/5) = 5$  (5's from 5, 10, 15, 20, 25). ($floor(x)$ is just the closest integer less than or equal to $x$.)
+- $\lfloor 27/5 \rfloor = 5$  (5's from 5, 10, 15, 20, 25). ($\lfloor x \rfloor$ is just the closest integer less than or equal to $x$.)
 
-- $floor(27/25) = 1$ (extra 5 from 25).
+- $\lfloor 27/25 \rfloor = 1$ (extra 5 from 25).
 
-- $floor(27/125) = 0$ (stop).
+- $\lfloor 27/125 \rfloor = 0$ (stop).
 
 - Total: 5 + 1 + 0 = 6 zeros.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

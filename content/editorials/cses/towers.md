@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-towers" >}}
 
-*Solution:*
+**Solution:**
 
 The idea is to maintain the top blocks of all towers in a `multiset`. For each new block, place it on the leftmost tower whose top is strictly greater; if no such tower exists, you start a new one. This greedy strategy works because always using the smallest possible valid tower keeps future placements flexible. The number of towers equals the size of the `multiset`.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

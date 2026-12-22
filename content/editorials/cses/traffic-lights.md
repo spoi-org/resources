@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-traffic-lights" >}}
 
-*Solution:*
+**Solution:**
 
 The program simulates cutting a stick of length `a` at `b` given positions. It uses a `set` to store all the positions of the traffic lights and a `multiset` to track road segment lengths without a traffic light. After each cut that a traffic light makes, it removes the old segment and adds two new ones. Finally, it prints the length of the largest segment remaining after each cut.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

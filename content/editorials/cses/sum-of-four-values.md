@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-sum-of-four-values" >}}
 
-*Solution:*
+**Solution:**
 
-This question is an extension of Sum of Three Values (See @sumoftwo). We can pick two numbers `v[i]`,  `v[j]` then seeing if there are any remainder 2 values `v[l]`, `v[r]` in the range `i+1` to `n-1` such that `v[i] + v[l] + v[r] = target`. The remainder 2 values are found by using the same 2 pointer approach as shown in the previous question.
+This question is an extension of Sum of Three Values (See [Sum of Three Values](/editorials/cses/sum-of-three-values/)). We can pick two numbers `v[i]`,  `v[j]` then seeing if there are any remainder 2 values `v[l]`, `v[r]` in the range `i+1` to `n-1` such that `v[i] + v[l] + v[r] = target`. The remainder 2 values are found by using the same 2 pointer approach as shown in the previous question.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

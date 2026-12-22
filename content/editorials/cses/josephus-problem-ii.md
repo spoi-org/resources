@@ -9,25 +9,25 @@ editorial:
 
 {{< problem "cses-josephus-problem-ii" >}}
 
-*Hint:*
+**Hint:**
 
-If you've thought about the question for a while, you would have realised that you need the ability to the following operations efficiently (i.e $O(log n)$):
+If you've thought about the question for a while, you would have realised that you need the ability to do the following operations efficiently (i.e $O(\log n)$):
 
 1. Jump from a certain number to the next number $k$ places ahead.
 1. Delete the element at the current index.
 
-@fenw explains the data structure known as a Fenwick tree which gives you to ability to do these operations.
+A Fenwick tree gives you the ability to do these operations.
 
-*Solution:*
+**Solution:**
 
-We can use the Fenwick Tree (Binary Indexed Tree) (See @fenw) as an indexed set to efficiently jump by any amount $k$ and remove elements.
+We can use the Fenwick Tree (Binary Indexed Tree) as an indexed set to efficiently jump by any amount $k$ and remove elements.
 
 Set every element from 1 to $n$ in the fenwick tree to 1 to indicate they are all in the list 1 time.
 Start at index 0, then jump $k$ places mod n so its circular, use the `search()` function to find what number is at that index + 1 (Fenwick Trees are 1 indexed) and remove it by subtracting it's frequency by 1.
 
-The time complexity is $O(n log n)$: $n$ removals, each taking $O(log n)$ for searching and removing.
+The time complexity is $O(n \log n)$: $n$ removals, each taking $O(\log n)$ for searching and removing.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-movie-festival-ii" >}}
 
-*Solution:*
+**Solution:**
 
 The movies are sorted by ending time so earlier-finishing movies are considered first. A `multiset` stores when each of the k watchers becomes free. For each movie, we find the watcher who become free as close as possible to when the current movie starts (i.e. the time when the watcher becomes free is the largest value less than or equal to the start time of the movie). If such a watcher exists, we assign the movie and update when the time when they become free. This greedy process maximizes the total number of movies watched.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-sliding-cost" >}}
 
-*Explanation* :
+**Explanation** :
 
 As in Sliding Median, keep two multisets split around the median but also track their sums. The total cost is `median * |low| − sumLow + sumHigh − median * |high|`. After each insertion/removal we rebalance and recompute using the maintained sums in O(1).
 
-*Code :*
+**Code :**
 
 ```cpp
 #include <bits/stdc++.h>

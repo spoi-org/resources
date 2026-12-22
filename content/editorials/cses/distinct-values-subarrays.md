@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-distinct-values-subarrays" >}}
 
-*Solution:*
+**Solution:**
 
-This code uses a sliding window to count subarrays with all distinct elements. The right pointer expands the window, while a frequency map (See @map) tracks duplicates. If a duplicate appears, the left pointer shrinks the window until all elements are unique again. At each position, the number of valid subarrays ending there is added to the answer.
+This code uses a sliding window to count subarrays with all distinct elements. The right pointer expands the window, while a frequency map (See the Maps concept notes) tracks duplicates. If a duplicate appears, the left pointer shrinks the window until all elements are unique again. At each position, the number of valid subarrays ending there is added to the answer.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>
@@ -51,11 +51,11 @@ int main() {
 }
 ```
 
-*Alternate Solution:*
+**Alternate Solution:**
 
 You can use a `set` instead of a `map`. This works by storing all elements in the current window in the `set`, when a duplicate of the element at the right pointer is found, you move the left pointer of the window and keep removing elements from the `set` until the duplicate element is removed, then add the element at the right pointer to the window.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

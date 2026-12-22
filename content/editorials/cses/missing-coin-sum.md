@@ -9,9 +9,9 @@ editorial:
 
 {{< problem "cses-missing-coin-sum" >}}
 
-*Hint:*
+**Hint:**
 
-*Solution:*
+**Solution:**
 
 By sorting the coins in non-decreasing order, we can process them greedily. The greedy approach is as follows:
 
@@ -26,7 +26,7 @@ This works because  we can create all sums from 0 to `sumSoFar`, and f the next 
 
 A gap occurs when a coin is too large to fill the next sum (`sumSoFar + 1`), making that sum impossible to form.
 
-*Code :*
+**Code :**
 
 ```cpp
 #include <bits/stdc++.h>

@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-raab-game-i" >}}
 
-*Hint:*
+**Hint:**
 
 Try to find the condition for when the scores can't be from an actual game. If they are from an actual game, come up with a systematic way to ensure player one wins $a$ times and player 2 wins $b$ times.
 
-*Solution:*
+**Solution:**
 
 For each test case, we first check if such a score is possible. The sum of the scores can't be greater than $n$ because in total, there can only be $n$ wins across $n$ rounds.
 It's also impossible for the score of 1 player to be $0$. This is because even if the winning player always plays a number 1 greater than the nil-scoring player, the last round is guaranteed to be winning for the nil-scoring player because they will have $n$ which beats the winning players $1$.
@@ -26,7 +26,7 @@ Next, the smallest $a$ elements, $1$ to $a$, are placed, ensuring wins for the f
 The remaining elements are appended in increasing order, resulting in draws for the remaining positions.
 This construction satisfies all constraints while maintaining valid permutations.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <iostream>

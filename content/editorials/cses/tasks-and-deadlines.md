@@ -9,7 +9,7 @@ editorial:
 
 {{< problem "cses-tasks-and-deadlines" >}}
 
-*Solution:*
+**Solution:**
 
 The greedy approach is to always prioritize tasks with the shortest durations first, because choosing a long task early delays all subsequent tasks and reduces their rewards by a larger amount. Say we have 2 tasks $X$ and $Y$ arranged in the following 2 arrangements:
 
@@ -23,7 +23,7 @@ The greedy approach is to always prioritize tasks with the shortest durations fi
 
 If you compare the change in score from the first ordering to the second ordering: in the second ordering, $Y$ gets completed $a$ units of time earlier so the score of $Y$ increases by $a$. However, $X$ gets completed $b$ units of time later, so the score of $X$ decreases by $b$. The net change in score is $a - b < 0$ which is lesser than it was in the first ordering. Hence you must sort the tasks by during to ensure the maximum score.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

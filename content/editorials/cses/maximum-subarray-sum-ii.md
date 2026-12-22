@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-maximum-subarray-sum-ii" >}}
 
-*Solution:*
+**Solution:**
 
 We can first build a prefix sum array so any subarray sum can be computed in O(1). A multiset stores prefix sums such that if you subtract the prefix sums in the multiset from the prefix sum at the current index `right`, you get the sums of subarrays with lengths `minLen` to `maxLen` ending at `right`. As `right` moves forward, new valid prefixes are added to the set. Prefixes that would make the subarray longer than b ending a `right` are removed. The smallest prefix in the `multiset`(`valid.begin()`) gives the maximum possible subarray ending at `right`. The answer is updated by comparing all such valid subarrays.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

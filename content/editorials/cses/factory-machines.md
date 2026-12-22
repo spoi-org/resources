@@ -9,15 +9,15 @@ editorial:
 
 {{< problem "cses-factory-machines" >}}
 
-*Hint:*
+**Hint:**
 
 Observe that the amount of items the machines in total produce increase consistently with time(i.e monotonically). You can also in $O(n)$ compute the amount of items the machines can make in a given amount of time. Think about how you could use this to find the minimum time to make $t$ items.
 
-*Solution:*
+**Solution:**
 
 The key idea is to use binary-search on answers. This means you assume the answer(minimum time to make $t$ items) is some time `mid`. You then compute how many items can be made in time `mid` by summing up `mid/v[i]` for each machine. If the amount of products you made is greater than or equal to `t`, you try a smaller time by halving the range towards smaller values. If you made less than `t` products, you try a larger time by halving the range towards larger values. This guarantees we find the earliest moment when production meets the target.
 
-*Code :*
+**Code :**
 
 ```cpp
 #include <bits/stdc++.h>

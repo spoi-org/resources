@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-grid-path-description" >}}
 
-*Hint:*
+**Hint:**
 
-Try using backtracking (see @backtracking) but optimizing it for cases when you know it's impossible to reach the bottom-left while covering all other squares.
+Try using backtracking (see the Backtracking concept notes) but optimizing it for cases when you know it's impossible to reach the bottom-left while covering all other squares.
 
-*Solution:*
+**Solution:**
 
 You start at the top-left cell and must end at the bottom-left cell without visiting any cell twice. Each move must follow the given string, where `?` allows any direction and other characters force a specific move. The code tries all allowed moves step by step while marking visited cells and backtracking when either all cells are reached or it's impossible to continue the path.
 
@@ -41,7 +41,7 @@ While you could implement this easily, this will be too slow. Hence, you need to
   <figcaption style="text-align:center;">2 regions formed by getting stopped by previously visited cells</figcaption>
 </figure>
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

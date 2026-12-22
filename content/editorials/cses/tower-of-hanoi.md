@@ -9,15 +9,15 @@ editorial:
 
 {{< problem "cses-tower-of-hanoi" >}}
 
-*Hint:*
+**Hint:**
 
 Think about a recurrence relation that relates the solution of $n$ and $n-1$. Then you can write the code as either recursion(easy) or as a loop(hard).
 
-*Solution:*
+**Solution:**
 
 The recurrence relation is as follows: to move a stack of n disks from a starting pillar to the ending pillar, you must first move n-1 disks from the starting pillar to the middle pillar, then move the $n$th disk from start to end, and then finally move the n-1 disks from the middle pillar to the end pillar.
 
-Here's the simple recursion (See @recur) code which solves the question.
+Here's the simple recursion (See the Recursion concept notes) code which solves the question.
 
 ```cpp
 #include <bits/stdc++.h>

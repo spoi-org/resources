@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-josephus-problem-i" >}}
 
-*Solution:*
+**Solution:**
 
-We store all people in a linked list (See @list), for efficient deletions while moving forward. An iterator walks through the list, skipping one person each time. When the iterator reaches the end, it wraps back to the beginning. Each erased element is printed in order.
+We store all people in a linked list (See the Linked List concept notes), for efficient deletions while moving forward. An iterator walks through the list, skipping one person each time. When the iterator reaches the end, it wraps back to the beginning. Each erased element is printed in order.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

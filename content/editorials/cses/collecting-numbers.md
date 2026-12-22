@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-collecting-numbers" >}}
 
-*Solution:*
+**Solution:**
 
 The program stores the index of each number in the order it appears. It then scans numbers from 1 to n and checks whether a number appears before its predecessor. Whenever this happens, a new round is required. The final count represents the total number of rounds needed.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

@@ -9,21 +9,21 @@ editorial:
 
 {{< problem "cses-apple-division" >}}
 
-*Hint*
+**Hint**
 
-Notice the low $n <= 20$. This means the approach will likely have a time complexity of $O(2^n)$ or $O(n dot 2^n)$.
-See @bitmask as a useful concept needed for this question.
+Notice the low $n \le 20$. This means the approach will likely have a time complexity of $O(2^n)$ or $O(n \cdot 2^n)$.
+See the Bitmask concept notes as a useful concept needed for this question.
 
-*Solution:*
+**Solution:**
 
-The problem asks you to split the apples into two groups so that their total weights differ as little as possible. By checking every subset with bitmasks (See @bitmask), you compute the sum of one subset and compare it with the other using `abs(total - 2*sum)`. The reason for this is as follows:
+The problem asks you to split the apples into two groups so that their total weights differ as little as possible. By checking every subset with bitmasks (See the Bitmask concept notes), you compute the sum of one subset and compare it with the other using `abs(total - 2*sum)`. The reason for this is as follows:
 
 Let $a$ and $b$ be the sum of the 2 subsets. Let $t$ be the total. Then $a + b = t => b = t - a$.
 $|b - a|$ can be written as $|(t - a) - a| = |t - 2 a|$ which is the same as `abs(total - 2*sum)`.
 
 The smallest such difference across all subsets gives the optimal answer.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

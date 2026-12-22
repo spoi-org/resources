@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-restaurant-customers" >}}
 
-*Solution:*
+**Solution:**
 
 The algorithm sorts all arrival and departure times, then uses two pointers to simulate guests entering and leaving. Each arrival increases the current count, and each departure decreases it. The maximum value reached during this sweep gives the peak number of guests present simultaneously.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

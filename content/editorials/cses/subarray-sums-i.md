@@ -9,13 +9,13 @@ editorial:
 
 {{< problem "cses-subarray-sums-i" >}}
 
-*Solution:*
+**Solution:**
 
 Because all numbers are positive adding or removing an element to the current subarray will increase or decrease the sum respectively. This lets us use a sliding window to keep track of the current sum of the subarray.
 
 For every element `r`, we first increase the size of the current subarray from `l`,`r-1` to `l`,`r` and increase the sum by `v[r]`. If this sum is greater than the target `x`, we shrink the window from the left and remove those elements from the sum until the sum is less than or equal to `x`. If the sum is equal to `x` we increase our answer by 1.
 
-*Code :*
+**Code :**
 
 ```cpp
 #include <bits/stdc++.h>

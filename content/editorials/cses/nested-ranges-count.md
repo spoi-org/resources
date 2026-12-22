@@ -9,11 +9,11 @@ editorial:
 
 {{< problem "cses-nested-ranges-count" >}}
 
-*Hint:*
+**Hint:**
 
 Try sorting the intervals in ascending order of left index and descending order of right index. What algorithm could you come up with where you only have to iterate once through the list to get the answer? Think about why this sorting method was mentioned and what advantages it has.
 
-*Solution:*
+**Solution:**
 
 The problem asks us to find two values for each range: the number of other ranges it contains, and the number of other ranges that contain it.
 A naive solution comparing every pair would be too slow ($O(n^2)$). We'll need a better approach.
@@ -22,7 +22,7 @@ Say we were to sort every interval in ascending order of their left index and in
 
 This applies to all ranges in the sorted list i.e. for any range $i$, any subsequent range $j$ will be contained by $i$ if the right index of range $j$ is less than $i$.
 
-Likewise, the converse also applies, for any range $i$, the *count* of ranges that $i$ is *contained* by is all ranges $j$, where $j < i$, such that right index of $j$ is more than right index of $i$.
+Likewise, the converse also applies, for any range $i$, the **count** of ranges that $i$ is **contained** by is all ranges $j$, where $j < i$, such that right index of $j$ is more than right index of $i$.
 
 Let's look at an example to understand this better:
 
@@ -36,19 +36,19 @@ Now the first range cannot be contained by anyone, because so the answer for ran
 
 Range 1 is contained by Range 0 because $10 > 8$, so the answer for range 1 is 1.
 
-Range 2 is contained by both range 0 and 1 because $10 > 6 "and" 8 > 6$. Therefore the answer for range 2 is 2.
+Range 2 is contained by both range 0 and 1 because $10 > 6 \text{ and } 8 > 6$. Therefore the answer for range 2 is 2.
 
-Lastly range 3 is contained by ranges 0 and 1 but *not* by range 2 because $10 > 7$, $8 > 7$, but $6 < 7$. Therefore the answer for range 3 is 2.
+Lastly range 3 is contained by ranges 0 and 1 but **not** by range 2 because $10 > 7$, $8 > 7$, but $6 < 7$. Therefore the answer for range 3 is 2.
 
 The output of the second line for the question hence would be $0, 1, 2, 2$
 
 This however only ends up solving half the question, we still need to find out for every range $i$, how many ranges it contains.
 
-For this we can use the same sorting order, just iterate in reverse. The reasoning is the same as before: for any range $i$, the *count* of ranges that $i$ *contains* is the number of ranges $j$, where $j > i$ such that right index of $j$ is less than the right index of $i$.
+For this we can use the same sorting order, just iterate in reverse. The reasoning is the same as before: for any range $i$, the **count** of ranges that $i$ **contains** is the number of ranges $j$, where $j > i$ such that right index of $j$ is less than the right index of $i$.
 
 Using the ranges given previously, range 3 can contain no other ranges, therefore it's answer is 0.
 
-Range 2 does *not* contain Range 3 because $7 > 6$. Therefore its answer is 0.
+Range 2 does **not** contain Range 3 because $7 > 6$. Therefore its answer is 0.
 
 Range 1 contains both range 2 and range 3 because $6 < 8$ and $7 < 8$. Therefore its answer is 2.
 
@@ -56,7 +56,7 @@ Lastly range 0 contains range 1, range 2, and range 3, because $8 < 10$, $6 < 10
 
 While the approach seems logical, how can we efficiently find out how many ranges have a right end point less than the current range or greater than the current range. For that, we can use a Fenwick tree as an indexed set. You can add the right index of all ranges either succeeding or preceding and then find the how many right indexes are more or less than the current range.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

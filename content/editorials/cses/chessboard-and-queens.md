@@ -9,17 +9,17 @@ editorial:
 
 {{< problem "cses-chessboard-and-queens" >}}
 
-*Hint:*
+**Hint:**
 
-Please see @backtracking for an explain to a question very similar to this one. You should then be able to solve this question easily.
+Please see the Backtracking concept notes for an explanation of a question very similar to this one. You should then be able to solve this question easily.
 
-*Solution:*
+**Solution:**
 
-This solution uses backtracking. Section @backtracking explains a problem very similar to this which was how do you place $n$ queens on an $n \times n$ chess board such that no 2 queens attack each other. This question on the other hand has $n = 8$ but has an additional condition that any cell with `*` is blocked.
+This solution uses backtracking. The Backtracking concept notes explain a problem very similar to this which was how do you place $n$ queens on an $n \times n$ chess board such that no 2 queens attack each other. This question on the other hand has $n = 8$ but has an additional condition that any cell with `*` is blocked.
 
 The code is almost the same with just one extra condition that if a cell is `*`, you can't place a queen.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

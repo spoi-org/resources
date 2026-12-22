@@ -9,7 +9,7 @@ editorial:
 
 {{< problem "cses-knight-moves-grid" >}}
 
-*Solution:*
+**Solution:**
 
 The program calculates the minimum number of knight moves needed to reach every square on an `n x n` chessboard starting from the top-left corner.
 
@@ -34,9 +34,9 @@ A visual understanding of the algorithm can be found in the image below:
 
 You move from the knight to all unvisited grid that are a knight move away. This approach guarantees the shortest path to any cell.
 
-The code does use a data structure called a queue, which you may be unfamiliar with. See @queue for what a queue is.
+The code does use a data structure called a queue, which you may be unfamiliar with. See the Queue concept notes for what a queue is.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>

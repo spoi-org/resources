@@ -9,13 +9,13 @@ editorial:
 
 {{< problem "cses-nearest-smaller-values" >}}
 
-*Solution:*
+**Solution:**
 
-We can use a stack (See @stack) of pairs (value, index) that stores the previously seen values that are less than the current value `x` in ascending order. This is achieved by first popping all elements greater than `x` and then either outputting the index at the top of the stack (`s.top.second`) or if the stack is empty, outputting zero. Finally push `x` into the stack.
+We can use a stack (See the Stacks concept notes) of pairs (value, index) that stores the previously seen values that are less than the current value `x` in ascending order. This is achieved by first popping all elements greater than `x` and then either outputting the index at the top of the stack (`s.top.second`) or if the stack is empty, outputting zero. Finally push `x` into the stack.
 
 The index at the top of the stack is guaranteed to be the closest value less than than `x` because any other values that are less than `x` which occurred earlier than the answer were pushed in first and hence will be lower in the stack than the answer.
 
-*Code:*
+**Code:**
 
 ```cpp
 #include <bits/stdc++.h>
