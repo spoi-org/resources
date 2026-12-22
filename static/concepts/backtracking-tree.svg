@@ -1,0 +1,755 @@
+<svg class="typst-doc" viewBox="0 0 455.37007874015745 349.9870237165354" width="455.37007874015745pt" height="349.9870237165354pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:h5="http://www.w3.org/1999/xhtml">
+    <path class="typst-shape" fill="#ffffff" fill-rule="nonzero" d="M 0 0v 349.98703 h 455.3701 v -349.98703 Z "/>
+    <g>
+        <g class="typst-group" transform="matrix(1 0 0 1 8 8)">
+            <g>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 184.251968503937 220.60816799999995)" d="M 0 0m 70.86614 0 l -70.86614 55.457428 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 256.1676490608062 234.16365354330708)" d="M 0 0m 12.074151 0 l -12.074151 28.346457 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 298.6873341001763 234.16365354330708)" d="M 0 0l 12.074151 28.346457 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 311.81102362204723 220.60816800000003)" d="M 0 0l 70.86614 55.457428 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 56.69291338582676 132.2834645669291)" d="M 0 0m 70.86614 0 l -70.86614 47.244095 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 131.25505511811022 141.73228346456693)" d="M 0 0m 10.477228 0 l -10.477228 20.954456 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 170.07874015748033 141.73228346456693)" d="M 0 0l 10.477228 20.954456 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 184.251968503937 132.2834645669291)" d="M 0 0l 70.86614 47.244095 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 99.21259842519684 47.24409448818897)" d="M 0 0m 70.86614 0 l -70.86614 47.244095 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 170.07874015748033 56.69291338582677)" d="M 0 0m 14.173228 0 l -14.173228 28.346457 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 212.5984251968504 56.69291338582677)" d="M 0 0l 14.173228 28.346457 "/>
+                <path class="typst-shape" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1 0 0 1 226.77165354330708 47.24409448818897)" d="M 0 0l 70.86614 47.244095 "/>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 170.07874015748033 0)" d="M 0 0h 56.692913 v 56.692913 h -56.692913 v -56.692913 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 170.07874015748033 0)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 42.51968503937008 85.03937007874016)" d="M 0 0h 56.692913 v 56.692913 h -56.692913 v -56.692913 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 42.51968503937008 85.03937007874016)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <image xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 127.55905511811024 85.03937007874016)" d="M 0 0h 56.692913 v 56.692913 h -56.692913 v -56.692913 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 127.55905511811024 85.03937007874016)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 0 162.68674015748033)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 l -0.0000000000000031470889 -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 0 162.6867401102362)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 0 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 12.451456692913386 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="0" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g901654048774B0A83B6F3149B2AC8035" x="3.0580000000000003" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="8.866" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="14.058" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="19.558" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="22.616" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="25.674" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 85.03937007874016 162.68674015748033)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 v -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 85.03937007874016 162.6867401102362)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 12.451456692913386 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="0" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g901654048774B0A83B6F3149B2AC8035" x="3.0580000000000003" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="8.866" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="14.058" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="19.558" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="22.616" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="25.674" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 170.07874015748033 162.68674015748033)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 v -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 170.07874015748033 162.6867401102362)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 12.451456692913386 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="0" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g901654048774B0A83B6F3149B2AC8035" x="3.0580000000000003" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="8.866" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="14.058" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="19.558" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="22.616" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="25.674" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 255.11811023622047 162.68674015748033)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 v -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 255.11811023622047 162.6867401102362)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 16.884456692913385 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="0" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="5.192" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="10.692" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="13.75" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="16.808" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 127.55905511811024 262.51011033070864)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 v -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 127.55905511811024 262.51011028346454)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 0 28.346456692913385)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 16.884456692913385 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="0" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="5.192" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="10.692" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="13.75" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="16.808" y="0" fill="#2ecc40" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 212.5984251968504 262.51011033070864)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 v -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 212.5984251968504 262.51011028346454)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 12.451456692913386 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="0" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g901654048774B0A83B6F3149B2AC8035" x="3.0580000000000003" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="8.866" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="14.058" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="19.558" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="22.616" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="25.674" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 297.6377952755906 262.51011033070864)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 v -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 297.6377952755906 262.51011028346454)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 12.451456692913386 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="0" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g901654048774B0A83B6F3149B2AC8035" x="3.0580000000000003" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="8.866" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="14.058" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="19.558" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="22.616" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="25.674" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 382.6771653543307 262.51011033070864)" d="M 0 0h 56.692913 v 71.47691 h -56.692913 v -71.47691 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 382.6771653543307 262.51011028346454)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <g class="typst-group">
+                                                    <g>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                        <image transform="matrix(1 0 0 1 14.173228346456693 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g>
+                                                                <image transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                            </g>
+                                                        </g>
+                                                        <g class="typst-group">
+                                                            <g/>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                        <g class="typst-group" transform="matrix(1 0 0 1 12.451456692913386 63.842913385826776)">
+                                            <g>
+                                                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="0" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g901654048774B0A83B6F3149B2AC8035" x="3.0580000000000003" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gFB1A5C2ADF98450208B2D7753BF34E20" x="8.866" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6A4334E4EFD4B48E81243FC3288EE3D6" x="14.058" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g6EA9BA5C6733585EE63CC9F6400BDF1" x="19.558" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#g7A2DCBBD4D9CF89044127C19F4D9FB8F" x="22.616" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                    <use xlink:href="#gE7A14EC7A67DFBD1D6B8F9CC2552F11D" x="25.674" y="0" fill="#ff4136" fill-rule="nonzero"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 212.5984251968504 85.03937007874016)" d="M 0 0h 56.692913 v 56.692913 h -56.692913 v -56.692913 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 212.5984251968504 85.03937007874016)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <image transform="matrix(1 0 0 1 28.346456692913385 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <path class="typst-shape" fill="none" transform="matrix(1 0 0 1 297.6377952755906 85.03937007874016)" d="M 0 0h 56.692913 v 56.692913 h -56.692913 v -56.692913 Z "/>
+                <g class="typst-group">
+                    <g>
+                        <g class="typst-group" transform="matrix(1 0 0 1 297.6377952755906 85.03937007874016)">
+                            <g>
+                                <g class="typst-group">
+                                    <g>
+                                        <g class="typst-group">
+                                            <g>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 0 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 0 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 14.173228346456693 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 28.346456692913385 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 0)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 14.173228346456693)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#d18b47" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 28.346456692913385)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <path class="typst-shape" fill="#ffce9e" fill-rule="nonzero" transform="matrix(1 0 0 1 42.51968503937008 42.51968503937008)" d="M 0 0v 14.173228 h 14.173228 v -14.173228 Z "/>
+                                                <image transform="matrix(1 0 0 1 42.51968503937008 0)" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0NSIgaGVpZ2h0PSI0NSI+CiAgPGcgc3R5bGU9ImZpbGw6I2ZmZmZmZjtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MS41O3N0cm9rZS1saW5lam9pbjpyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDksMjYgQyAxNy41LDI0LjUgMzAsMjQuNSAzNiwyNiBMIDM4LjUsMTMuNSBMIDMxLDI1IEwgMzAuNywxMC45IEwgMjUuNSwyNC41IEwgMjIuNSwxMCBMIDE5LjUsMjQuNSBMIDE0LjMsMTAuOSBMIDE0LDI1IEwgNi41LDEzLjUgTCA5LDI2IHoiLz4KICAgIDxwYXRoIGQ9Ik0gOSwyNiBDIDksMjggMTAuNSwyOCAxMS41LDMwIEMgMTIuNSwzMS41IDEyLjUsMzEgMTIsMzMuNSBDIDEwLjUsMzQuNSAxMSwzNiAxMSwzNiBDIDkuNSwzNy41IDExLDM4LjUgMTEsMzguNSBDIDE3LjUsMzkuNSAyNy41LDM5LjUgMzQsMzguNSBDIDM0LDM4LjUgMzUuNSwzNy41IDM0LDM2IEMgMzQsMzYgMzQuNSwzNC41IDMzLDMzLjUgQyAzMi41LDMxIDMyLjUsMzEuNSAzMy41LDMwIEMgMzQuNSwyOCAzNiwyOCAzNiwyNiBDIDI3LjUsMjQuNSAxNy41LDI0LjUgOSwyNiB6Ii8+CiAgICA8cGF0aCBkPSJNIDExLjUsMzAgQyAxNSwyOSAzMCwyOSAzMy41LDMwIiBzdHlsZT0iZmlsbDpub25lIi8+CiAgICA8cGF0aCBkPSJNIDEyLDMzLjUgQyAxOCwzMi41IDI3LDMyLjUgMzMsMzMuNSIgc3R5bGU9ImZpbGw6bm9uZSIvPgogICAgPGNpcmNsZSBjeD0iNiIgY3k9IjEyIiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI5IiByPSIyIiAvPgogICAgPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjgiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMSIgY3k9IjkiIHI9IjIiIC8+CiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjEyIiByPSIyIiAvPgogIDwvZz4KPC9zdmc+Cg==" width="14.173228346456693" height="14.173228346456693" preserveAspectRatio="none"/>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                                <g class="typst-group">
+                                                    <g/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs id="glyph">
+        <symbol id="g7A2DCBBD4D9CF89044127C19F4D9FB8F" overflow="visible">
+            <path d="M 0 0m 2.717 0 v 0.341 c -0.7260001 0 -0.77 0.055000007 -0.77 0.484 v 4.037 l -1.54 -0.12099981 v -0.34100008 c 0.715 0 0.81399995 -0.065999985 0.81399995 -0.605 v -2.959 c 0 -0.49499997 -0.12099993 -0.49499997 -0.8579999 -0.49499997 v -0.341 l 1.2099999 0.033 c 0.385 0 0.77 -0.022 1.144 -0.033 Z m -0.605 6.644 c 0 0.29699993 -0.25300002 0.5829997 -0.58299994 0.5829997 c -0.37400007 0 -0.59400004 -0.3079996 -0.59400004 -0.5829997 c 0 -0.29699993 0.25299996 -0.5830002 0.583 -0.5830002 c 0.37399995 0 0.594 0.3080001 0.594 0.5830002 Z "/>
+        </symbol>
+        <symbol id="g901654048774B0A83B6F3149B2AC8035" overflow="visible">
+            <path d="M 0 0m 5.8849998 0 v 0.341 c -0.57199955 0 -0.84699965 0 -0.8579998 0.33 v 2.101 c 0 0.94599986 0 1.287 -0.34100008 1.6829998 c -0.1539998 0.18700027 -0.5169997 0.40700006 -1.155 0.40700006 c -0.803 0 -1.3199999 -0.47300005 -1.6279999 -1.155 v 1.155 l -1.551 -0.12099981 v -0.34100008 c 0.77 0 0.85800004 -0.07700014 0.85800004 -0.6160002 v -2.948 c 0 -0.49499997 -0.12100005 -0.49499997 -0.85800004 -0.49499997 v -0.341 l 1.243 0.033 l 1.2319999 -0.033 v 0.341 c -0.737 0 -0.8579999 0 -0.8579999 0.49499997 v 2.024 c 0 1.1440003 0.781 1.76 1.485 1.76 c 0.69299984 0 0.8140001 -0.59399986 0.8140001 -1.221 v -2.563 c 0 -0.49499997 -0.12100029 -0.49499997 -0.85800004 -0.49499997 v -0.341 l 1.2429998 0.033 Z "/>
+        </symbol>
+        <symbol id="gFB1A5C2ADF98450208B2D7753BF34E20" overflow="visible">
+            <path d="M 0 0m 5.588 4.4 v 0.34100008 c -0.25299978 -0.022000313 -0.572 -0.032999992 -0.8249998 -0.032999992 l -0.957 0.032999992 v -0.34100008 c 0.40699983 -0.011000156 0.5280001 -0.26399994 0.5280001 -0.47300005 c 0 -0.09899998 -0.022000313 -0.14300013 -0.065999985 -0.26400018 l -1.1220002 -2.8049998 l -1.2319999 3.069 c -0.065999985 0.14300013 -0.065999985 0.1869998 -0.065999985 0.1869998 c 0 0.28600025 0.4289999 0.28600025 0.62699986 0.28600025 v 0.34100008 l -1.1989999 -0.032999992 c -0.29700005 0 -0.73700005 0.01099968 -1.067 0.032999992 v -0.34100008 c 0.693 0 0.737 -0.065999985 0.88 -0.40700006 l 1.5840001 -3.905 c 0.065999985 -0.154 0.08799982 -0.20899999 0.23099995 -0.20899999 c 0.14299989 0 0.18700004 0.099 0.23099995 0.20899999 l 1.4410002 3.5749998 c 0.09899998 0.25300002 0.28599977 0.7260001 1.0119996 0.7370002 Z "/>
+        </symbol>
+        <symbol id="g6A4334E4EFD4B48E81243FC3288EE3D6" overflow="visible">
+            <path d="M 0 0m 5.313 0.979 v 0.61600006 h -0.2750001 v -0.61600006 c 0 -0.638 -0.2750001 -0.704 -0.3959999 -0.704 c -0.3630004 0 -0.40700006 0.49499997 -0.40700006 0.54999995 v 2.2 c 0 0.4619999 0 0.8909998 -0.39600015 1.2979999 c -0.4289999 0.4289999 -0.9790001 0.605 -1.507 0.605 c -0.90200007 0 -1.661 -0.5170002 -1.661 -1.243 c 0 -0.32999992 0.21999997 -0.51699996 0.50600004 -0.51699996 c 0.30799997 0 0.5059999 0.22000003 0.5059999 0.50600004 c 0 0.13199997 -0.054999948 0.49500012 -0.561 0.5059998 c 0.29700005 0.38500023 0.83599997 0.50600004 1.188 0.50600004 c 0.53900003 0 1.1660001 -0.4289999 1.1660001 -1.408 v -0.40699983 c -0.5610001 -0.032999992 -1.3310001 -0.065999985 -2.0240002 -0.39600015 c -0.82500005 -0.37399983 -1.1 -0.94599986 -1.1 -1.43 c 0 -0.891 1.067 -1.166 1.76 -1.166 c 0.7260001 0 1.2319999 0.44 1.441 0.95699996 c 0.04399991 -0.43999997 0.34100008 -0.90199995 0.8579998 -0.90199995 c 0.23100042 0 0.9020004 0.154 0.9020004 1.045 Z m -1.8370001 0.561 c 0 -1.045 -0.79200006 -1.4189999 -1.2870002 -1.4189999 c -0.5389999 0 -0.9899999 0.385 -0.9899999 0.935 c 0 0.605 0.462 1.5179999 2.277 1.5839999 Z "/>
+        </symbol>
+        <symbol id="g6EA9BA5C6733585EE63CC9F6400BDF1" overflow="visible">
+            <path d="M 0 0m 2.805 0 v 0.341 c -0.737 0 -0.85800004 0 -0.85800004 0.49499997 v 6.798 l -1.584 -0.12099981 v -0.34100008 c 0.77 0 0.8579999 -0.07700014 0.8579999 -0.6160002 v -5.72 c 0 -0.49499997 -0.12099993 -0.49499997 -0.8579999 -0.49499997 v -0.341 l 1.221 0.033 Z "/>
+        </symbol>
+        <symbol id="gE7A14EC7A67DFBD1D6B8F9CC2552F11D" overflow="visible">
+            <path d="M 0 0m 5.797 0 v 0.341 c -0.77 0 -0.8579998 0.07699999 -0.8579998 0.61600006 v 6.677 l -1.5840001 -0.12099981 v -0.34100008 c 0.77 0 0.8579998 -0.07700014 0.8579998 -0.6160002 v -2.376 c -0.31899977 0.3960004 -0.7919998 0.68200016 -1.3859999 0.68200016 c -1.2979999 0 -2.4529998 -1.0780001 -2.4529998 -2.497 c 0 -1.3970001 1.0780001 -2.486 2.332 -2.486 c 0.704 0 1.1989999 0.37399998 1.4739997 0.726 v -0.726 Z m -1.6170001 1.298 c 0 -0.19799995 0 -0.22000003 -0.12099981 -0.407 c -0.32999992 -0.528 -0.82500005 -0.77 -1.2980001 -0.77 c -0.4949999 0 -0.8909999 0.286 -1.155 0.704 c -0.286 0.45100003 -0.319 1.0780001 -0.319 1.529 c 0 0.40699983 0.022000074 1.0669999 0.34100008 1.5619998 c 0.23099995 0.34100008 0.6489999 0.704 1.243 0.704 c 0.385 0 0.8469999 -0.16499996 1.188 -0.65999985 c 0.12099981 -0.18700004 0.12099981 -0.20900011 0.12099981 -0.40700006 Z "/>
+        </symbol>
+    </defs>
+</svg>
