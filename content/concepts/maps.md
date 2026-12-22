@@ -4,7 +4,7 @@ title: "Maps"
 weight: 19
 ---
 
-A map is a key-value data structure similar to a set (see @set), but storing pairs instead of single values. Maps are used in Subarray Sums II and many counting problems.
+A map is a key-value data structure similar to a set (see [Sets](/getting-started/built-in/set/)), but storing pairs instead of single values. Maps are used in Subarray Sums II and many counting problems.
 
 A map is a data structure in C++ which has the following properties:
 

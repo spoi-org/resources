@@ -70,10 +70,10 @@ Finally, we end up printing all values that are currently in `st` from top to bo
 
 Stacks are particularly useful for:
 
-- *Reversing elements*: Since stacks follow LIFO, pushing elements and then popping them gives you the reverse order.
-- *Balanced parentheses*: Push opening brackets onto the stack and pop when you encounter closing brackets.
-- *Function call tracking*: The system uses a call stack to keep track of function calls and returns.
-- *Depth-First Search (DFS)*: Stacks can be used to implement DFS traversal in graphs and trees.
+- **Reversing elements**: Since stacks follow LIFO, pushing elements and then popping them gives you the reverse order.
+- **Balanced parentheses**: Push opening brackets onto the stack and pop when you encounter closing brackets.
+- **Function call tracking**: The system uses a call stack to keep track of function calls and returns.
+- **Depth-First Search (DFS)**: Stacks can be used to implement DFS traversal in graphs and trees.
 
 ## Size and Empty Check
 

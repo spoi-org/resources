@@ -4,7 +4,7 @@ title: "Recursion"
 weight: 5
 ---
 
-Recursion is the concept of calling some function inside of itself. It forms the foundation for many algorithms, including backtracking (see @backtracking) and dynamic programming with memoization (see @dp). Say we want to compute the factorial of a number $n$. We can do:
+Recursion is the concept of calling some function inside of itself. It forms the foundation for many algorithms, including backtracking (see [Backtracking](/concepts/backtracking/)) and dynamic programming with memoization (see [Dynamic Programming](/techniques/dynamic-programming/)). Say we want to compute the factorial of a number $n$. We can do:
 
 
 ```cpp

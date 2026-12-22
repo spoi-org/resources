@@ -25,13 +25,13 @@ To then go from one permutation to the next, there are 3 steps:
 
 1. Scan from right to left. The first position where you find the current element less than the next one (`str[i] < str[i+1]`) is the pivot.
 
-2. Swap the element at the pivot with its upper bound to the right of it (See @lbub).
+2. Swap the element at the pivot with its upper bound to the right of it (See [lower and upper bound](/techniques/binary-search/stl/)).
 
 3. Reverse all elements after the pivot.
 
 Try this out with your letter sequence, and you'll see that this is probably what you do intuitively without realizing it.
 
-*Here's the code for that algorithm:*
+**Here's the code for that algorithm:**
 
 
 ```cpp

@@ -47,13 +47,13 @@ While we have written comments, we'll still go deeper to explain the most import
 
 - `*d = 15` changes the value at memory location `d` to 15, which also changes `a` and `c`.
 
-- `delete b` is the most important line. *Every time you use the keyword new, you must use delete to free up the memory*. Otherwise, that memory will remain allocated to nobody after your program has ended. This is called a memory leak, and the only way to free up such "leaked" memory is by restarting your computer.
+- `delete b` is the most important line. **Every time you use the keyword new, you must use delete to free up the memory**. Otherwise, that memory will remain allocated to nobody after your program has ended. This is called a memory leak, and the only way to free up such "leaked" memory is by restarting your computer.
 
 To summarize the new syntax of pointers:
 
 1. `int *x` creates a pointer which stores a memory location.
 
-1. `*x` *dereferences* the pointer, allowing you to see the value.
+1. `*x` **dereferences** the pointer, allowing you to see the value.
 
 1. `int &x` allows you to pass another variable by reference, i.e., both variables share the same memory location.
 

@@ -94,8 +94,6 @@ Sample input:
   ```
 
 
-]
-
 Output:
 
 
@@ -103,8 +101,6 @@ Output:
   -5 -6 9 8 -1 -2
   ```
 
-
-]
 
 As you can see from the code, if you want to store a value, you simply update `*it`. If you want to insert a value before the current iterator, use `l.insert(it, val)`. Lastly, if you want to erase the current iterator, use `l.erase(it)`. `erase()` also returns the position to the next iterator so that you don't invalidate your current iterator.
 

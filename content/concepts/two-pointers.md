@@ -9,18 +9,22 @@ The two-pointer technique is a powerful approach for solving problems on sorted 
 ## When to Use Two Pointers
 
 Use the two-pointer technique when:
-- *Finding pairs with a target sum*: One pointer at start, one at end
-- *Merging two sorted arrays*: One pointer in each array
-- *Removing duplicates*: One pointer for reading, one for writing
-- *Sliding window problems*: Left and right boundaries of a window
+- **Finding pairs with a target sum**: One pointer at start, one at end
+- **Merging two sorted arrays**: One pointer in each array
+- **Removing duplicates**: One pointer for reading, one for writing
+- **Sliding window problems**: Left and right boundaries of a window
 
 ## Example: Sum of Two Values
 
 Given a sorted array, find two numbers that sum to a target value.
 
-[
-
-]
+<figure>
+  <img
+    src="/concepts/two-pointers.svg"
+    alt="Sorted array with pointer L on 1 and pointer R on 15, which sum to the target 16"
+    style="display:block; width:100%; max-width:420px; height:auto; margin:0 auto;"
+  >
+</figure>
 
 The algorithm works as follows:
 1. Start with `left = 0` and `right = n-1`
@@ -45,4 +49,4 @@ while (left < right) {
 ```
 
 
-This technique is used in Sum of Two Values, Sum of Three Values, and Sum of Four Values problems. See also @sliding-window for the related sliding window technique.
+This technique is used in Sum of Two Values, Sum of Three Values, and Sum of Four Values problems. See also [Sliding Window](/concepts/sliding-window/) for the related sliding window technique.

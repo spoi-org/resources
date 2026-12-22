@@ -4,7 +4,7 @@ title: "Deque"
 weight: 21
 ---
 
-A *deque* (pronounced "deck") stands for *double-ended queue*. Unlike a regular queue where you can only add elements at the back and remove from the front, a deque allows you to efficiently add and remove elements from both ends.
+A **deque** (pronounced "deck") stands for **double-ended queue**. Unlike a regular queue where you can only add elements at the back and remove from the front, a deque allows you to efficiently add and remove elements from both ends.
 
 In C++, the deque data structure is already implemented as `std::deque`.
 
@@ -19,9 +19,9 @@ Some of the operations a `deque` supports are:
 
 Let's look at a basic problem to understand how deques work:
 
-*Problem:* You're managing a special queue where VIP customers can join at the front of the line, regular customers join at the back, and you can serve customers from either end. Implement this system.
+**Problem:** You're managing a special queue where VIP customers can join at the front of the line, regular customers join at the back, and you can serve customers from either end. Implement this system.
 
-*Solution:*
+**Solution:**
 
 
 ```cpp
@@ -92,9 +92,9 @@ Serving Alice from the front
 
 ## Sliding Window Maximum - Converting $O(n^2)$ to $O(n)$
 
-One of the most powerful applications of a deque is in solving the *sliding window maximum* problem, which demonstrates how deques can optimize algorithms from $O(n^2)$ to $O(n)$.
+One of the most powerful applications of a deque is in solving the **sliding window maximum** problem, which demonstrates how deques can optimize algorithms from $O(n^2)$ to $O(n)$.
 
-*Problem:* You have an array of $n$ integers and a window of size $k$ that moves from left to right. At each position, you need to find the maximum element in the current window. For example, with array `[1, 3, -1, -3, 5, 3, 6, 7]` and `k = 3`, the maximums are `[3, 3, 5, 5, 6, 7]`.
+**Problem:** You have an array of $n$ integers and a window of size $k$ that moves from left to right. At each position, you need to find the maximum element in the current window. For example, with array `[1, 3, -1, -3, 5, 3, 6, 7]` and `k = 3`, the maximums are `[3, 3, 5, 5, 6, 7]`.
 
 The naive approach would be to loop through each window and find the maximum, which takes $O(n \times k)$ time. With a deque, we can solve this in $O(n)$.
 
@@ -106,7 +106,7 @@ Here's how it works:
 2. Remove elements from the front if they're outside the current window.
 3. The front element is always the maximum of the current window.
 
-*Solution:*
+**Solution:**
 
 
 ```cpp

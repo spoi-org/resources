@@ -48,6 +48,3 @@ int main(){
   return 0;
 }
 ```
-
-
-//TODO: Write about merge sort.

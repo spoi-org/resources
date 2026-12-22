@@ -4,11 +4,11 @@ title: "Queue"
 weight: 18
 ---
 
-A *queue* behaves very similarly to a queue in real life. Say you wish to buy tickets for a movie. You must first join the back of the queue, then the people who joined before you must all receive their tickets before you can buy your own ticket and leave the front of the queue.
+A **queue** behaves very similarly to a queue in real life. Say you wish to buy tickets for a movie. You must first join the back of the queue, then the people who joined before you must all receive their tickets before you can buy your own ticket and leave the front of the queue.
 
-In C++, joining the queue is called *pushing* an element into the queue. Leaving the front of the queue is called being *popped* from the queue.
+In C++, joining the queue is called **pushing** an element into the queue. Leaving the front of the queue is called being **popped** from the queue.
 
-The data structure of a *queue* has already been implemented in C++ as `std::queue`.
+The data structure of a **queue** has already been implemented in C++ as `std::queue`.
 
 Some of the operations a `queue` supports are:
 
@@ -18,9 +18,9 @@ Some of the operations a `queue` supports are:
 
 Let's look at a practical problem that demonstrates how queues work:
 
-*Problem:* You are managing a ticket counter. People arrive and join the queue. Every person has a name and the number of tickets they want. Process each person in the order they arrived, and print their information when serving them.
+**Problem:** You are managing a ticket counter. People arrive and join the queue. Every person has a name and the number of tickets they want. Process each person in the order they arrived, and print their information when serving them.
 
-*Solution:*
+**Solution:**
 
 
 ```cpp
@@ -86,8 +86,6 @@ Sample input:
   ```
 
 
-]
-
 Output:
 
 
@@ -100,8 +98,6 @@ Output:
   Serving Eve 1 ticket.
   ```
 
-
-]
 
 As you can see, the people are served in exactly the same order they joined the queue. Alice joined first, so she was served first, and Eve joined last, so she was served last.
 
