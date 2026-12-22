@@ -22,6 +22,19 @@ $$
 \sum_{i=1}^{n} i = \frac{n(n+1)}{2}
 $$
 
+To see why it holds, write the sum forwards and backwards and add the two rows term by term:
+
+$$
+\begin{array}{rcccccccccc}
+S &=& 1 &+& 2 &+& 3 &+& \cdots &+& n \\
+S &=& n &+& (n-1) &+& (n-2) &+& \cdots &+& 1 \\
+\hline
+2S &=& (n+1) &+& (n+1) &+& (n+1) &+& \cdots &+& (n+1)
+\end{array}
+$$
+
+There are $n$ pairs that each add up to $n+1$, so $2S = n(n+1)$.
+
 so we sum up all input numbers and subtract this from the sum of the first $n$ numbers.
 
 ```cpp

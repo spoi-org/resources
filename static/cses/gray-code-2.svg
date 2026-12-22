@@ -1,0 +1,33 @@
+<svg class="typst-doc" viewBox="0 0 27 64.052" width="27pt" height="64.052pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:h5="http://www.w3.org/1999/xhtml">
+    <path class="typst-shape" fill="#ffffff" fill-rule="nonzero" d="M 0 0v 64.052 h 27 v -64.052 Z "/>
+    <g>
+        <g class="typst-group" transform="matrix(1 0 0 1 8 8)">
+            <g>
+                <g class="typst-text" transform="matrix(1 0 0 -1 0 7.513000000000001)">
+                    <use xlink:href="#gE4D38A26A8F2298CF0EC072F9302228D" x="0" y="0" fill="#000000" fill-rule="nonzero"/>
+                    <use xlink:href="#gE4D38A26A8F2298CF0EC072F9302228D" x="5.5" y="0" fill="#000000" fill-rule="nonzero"/>
+                </g>
+                <g class="typst-text" transform="matrix(1 0 0 -1 0 21.026)">
+                    <use xlink:href="#gE4D38A26A8F2298CF0EC072F9302228D" x="0" y="0" fill="#000000" fill-rule="nonzero"/>
+                    <use xlink:href="#g216FBDDD2B8F6978653878B3B068DC0B" x="5.5" y="0" fill="#000000" fill-rule="nonzero"/>
+                </g>
+                <g class="typst-text" transform="matrix(1 0 0 -1 0 34.539)">
+                    <use xlink:href="#g216FBDDD2B8F6978653878B3B068DC0B" x="0" y="0" fill="#000000" fill-rule="nonzero"/>
+                    <use xlink:href="#g216FBDDD2B8F6978653878B3B068DC0B" x="5.5" y="0" fill="#000000" fill-rule="nonzero"/>
+                </g>
+                <g class="typst-text" transform="matrix(1 0 0 -1 0 48.052)">
+                    <use xlink:href="#g216FBDDD2B8F6978653878B3B068DC0B" x="0" y="0" fill="#000000" fill-rule="nonzero"/>
+                    <use xlink:href="#gE4D38A26A8F2298CF0EC072F9302228D" x="5.5" y="0" fill="#000000" fill-rule="nonzero"/>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs id="glyph">
+        <symbol id="gE4D38A26A8F2298CF0EC072F9302228D" overflow="visible">
+            <path d="M 0 0m 5.06 3.52 c 0 0.8800001 -0.05499983 1.7599998 -0.44000006 2.574 c -0.50600004 1.0560002 -1.408 1.2319999 -1.8699999 1.2319999 c -0.6600001 0 -1.463 -0.28599977 -1.914 -1.3089995 c -0.35199997 -0.7590003 -0.40699998 -1.6170001 -0.40699998 -2.4970002 c 0 -0.82500005 0.044 -1.8149999 0.49500003 -2.651 c 0.47299993 -0.89100003 1.276 -1.1110001 1.815 -1.1110001 c 0.59399986 0 1.4300001 0.231 1.9139998 1.276 c 0.35200024 0.75899994 0.40700006 1.617 0.40700006 2.486 Z m -0.9130001 0.13199997 c 0 -0.82500005 0 -1.573 -0.12099981 -2.277 c -0.16499996 -1.0450001 -0.79200006 -1.375 -1.287 -1.375 c -0.42900014 0 -1.0780001 0.275 -1.2760001 1.331 c -0.12099993 0.65999997 -0.12099993 1.672 -0.12099993 2.321 c 0 0.704 0 1.4299998 0.08799994 2.0240002 c 0.20899999 1.309 1.034 1.408 1.3090001 1.408 c 0.36299992 0 1.089 -0.19799995 1.2980001 -1.2870002 c 0.10999966 -0.6160002 0.10999966 -1.4520001 0.10999966 -2.145 Z "/>
+        </symbol>
+        <symbol id="g216FBDDD2B8F6978653878B3B068DC0B" overflow="visible">
+            <path d="M 0 0m 4.609 0 v 0.341 h -0.35200024 c -0.99 0 -1.023 0.12100002 -1.023 0.528 v 6.171 c 0 0.26399994 0 0.28599977 -0.25300002 0.28599977 c -0.6819999 -0.704 -1.65 -0.704 -2.0019999 -0.704 v -0.3409996 c 0.22000003 0 0.8690001 0 1.4410001 0.28599977 v -5.698 c 0 -0.39600003 -0.032999992 -0.528 -1.0230001 -0.528 h -0.352 v -0.341 c 0.385 0.033 1.3420001 0.033 1.782 0.033 c 0.44000006 0 1.3970001 0 1.7820003 -0.033 Z "/>
+        </symbol>
+    </defs>
+</svg>
