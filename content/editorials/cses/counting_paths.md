@@ -279,3 +279,79 @@ The overall time complexity is $\mathcal{O}((N+M)\log N)$ and the space complexi
 ## Implementation
 
 [Editorial author's implementation](https://cses.fi/paste/7d55602ace4f6c5312ce8eb/)
+```cpp
+ll LOG = 18;
+ll n;
+vector<vll> par, adj;
+vll dep, a, dp;
+void dfs(ll node = 1, ll p = 0) {
+    for (ll v : adj[node]) {
+        if (v != p) {
+            dep[v] = dep[node] + 1;
+            par[v][0] = node;
+            for (ll i = 1; i < LOG; i++) {
+                par[v][i] = par[par[v][i - 1]][i - 1];
+            }
+            dfs(v, node);
+        }
+    }
+}
+ll lca(ll u, ll v) {
+    if (dep[u] < dep[v]) {
+        swap(u, v);
+    }
+    ll k = dep[u] - dep[v];
+    for (ll i = LOG - 1; i >= 0; i--) {
+        if (k & (1 << i)) {
+            u = par[u][i];
+        }
+    }
+    if (u == v) return u;
+    for (ll i = LOG - 1; i >= 0; i--) {
+        if (par[u][i] != par[v][i]) {
+            u = par[u][i];
+            v = par[v][i];
+        }
+    }
+    return par[u][0];
+}
+void dfs_dp(ll node = 1, ll p = 0) {
+    dp[node] = a[node];
+    for (ll v : adj[node]) {
+        if (v != p) {
+            dfs_dp(v, node);
+            dp[node] += dp[v];
+        }
+    }
+}
+void solve() {
+    ll m;
+    cin >> n >> m;
+    par.resize(n + 1, vll(LOG));
+    dep.resize(n + 1);
+    a.resize(n + 1);
+    dp.resize(n + 1);
+    adj.resize(n + 1);
+    for (int i = 2; i <= n; i++) {
+        ll u, v;
+        cin >> u >> v;
+        adj[u].pb(v);
+        adj[v].pb(u);
+    }
+    dfs();
+    while (m--) {
+        ll u, v;
+        cin >> u >> v;
+        ll l = lca(u, v);
+        ll p = par[l][0];
+        a[u] += 1;
+        a[v] += 1;
+        a[l] -= 1;
+        if (p != 0) a[p] -= 1;
+    }
+    dfs_dp();
+    for (int i = 1; i <= n; i++) {
+        cout << dp[i] << ' ';
+    }
+}
+```
