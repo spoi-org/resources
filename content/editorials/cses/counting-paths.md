@@ -9,33 +9,25 @@ editorial:
 
 *Editorial written by asphalt.*
 
-[Counting Paths — CSES](https://cses.fi/problemset/task/1136)
+{{< problem "cses-counting-paths" >}}
 
 ## Solution
 
 **Note: [binary lifting](https://resources.spoi.org.in/techniques/binary-lifting/) and [difference arrays](https://resources.spoi.org.in/techniques/static-range-queries/when-inverses-exist/difference-arrays/) are prerequisites.**
 
-The naive solution would be to traverse the path from $u$ to $v$ for every query and increment the answer of every node on the path. This would have a worst-case complexity of $\mathcal{O}(NM)$.
-
-If we had an array, we could have simply used difference arrays to solve the problem. But what we have is a tree, so things are a little trickier. We somehow want to use the same ideas as that of an array and solve the problem.
+If we had an array, we could use difference arrays. But what we have is a tree. How do we use the same idea here?
 
 ### Extending difference arrays to trees
 
-Let's root our tree at node $1$ and create an array $\mathrm{diff}$ of size $N+1$, initially filled with zeroes, where $\mathrm{diff}[u]$ corresponds to node $u$.
+Let's root the tree at node $1$. Let $a[u]$ be the difference value stored at node $u$, initially $0$.
 
-In an array, we propagate values from left to right by computing prefix sums. Can we do something similar on a tree?
-
-Well, we can propagate values upwards towards the root by computing subtree sums.
-
-Let $\mathrm{dp}[u]$ be the sum of all values of $\mathrm{diff}$ in the subtree of $u$.
+In an array, we take prefix sums from left to right. On a tree, let's go upwards from the leaves towards the root. Each node receives the sums from all its children, so we get
 
 $$
-\mathrm{dp}[u] = \mathrm{diff}[u] + \sum_{v \text{ is a child of } u} \mathrm{dp}[v]
+\mathrm{dp}[u] = a[u] + \sum_{v \text{ is a child of } u} \mathrm{dp}[v].
 $$
 
-Let's take an example.
-
-In the following diagrams, the number inside each node denotes its index and its colour denotes its subtree sum.
+In other words, $\mathrm{dp}[u]$ is the sum of $a$ over the subtree of $u$. In the diagrams, the number is the node index and the colour shows its subtree sum.
 
 <div style="display:flex;justify-content:center;margin:1.5rem 0">
   <svg role="img" viewBox="0 0 320 42" width="100%" style="max-width:320px;height:auto" aria-label="Subtree sums 0, 1 and 2, shown from unfilled to dark blue.">
@@ -48,7 +40,7 @@ In the following diagrams, the number inside each node denotes its index and its
   </svg>
 </div>
 
-Suppose we perform $\mathrm{diff}[6] \mathrel{+}= 1$ and compute the subtree sums.
+**Adding $1$ at node $6$.** The contribution goes all the way up to the root.
 
 <div style="display:flex;justify-content:center;margin:1.5rem 0">
   <svg role="img" viewBox="0 0 340 250" width="100%" style="max-width:320px;height:auto" aria-label="Nodes 6, 5, 2 and 1 each receive one.">
@@ -70,13 +62,7 @@ Suppose we perform $\mathrm{diff}[6] \mathrel{+}= 1$ and compute the subtree sum
   </svg>
 </div>
 
-Observe that all nodes on the path from $6$ to the root get a contribution of $1$, as $6$ lies in the subtree of all its ancestors.
-
-But what if we only wanted to add $1$ to all nodes on the path from $6$ to $2$?
-
-Recall that in difference arrays, we subtracted $x$ from $\mathrm{diff}[r+1]$ to cancel the effect of the prefix sum beyond $r$.
-
-Similarly, here we can simply subtract $1$ from $\mathrm{diff}[\mathrm{parent}[2]]$ to cancel the contribution beyond $2$.
+**Stopping at node $2$.** Just as we subtract $1$ at $r+1$ in a difference array, we subtract $1$ at the parent of $2$, i.e. node $1$.
 
 <div style="display:flex;justify-content:center;margin:1.5rem 0">
   <svg role="img" viewBox="0 0 340 250" width="100%" style="max-width:320px;height:auto" aria-label="Only nodes 6, 5 and 2 receive one.">
@@ -98,33 +84,9 @@ Similarly, here we can simply subtract $1$ from $\mathrm{diff}[\mathrm{parent}[2
   </svg>
 </div>
 
-This is exactly what we wanted!
-
-So in general, if we want to add $1$ to all nodes on the path from $u$ to some ancestor $v$, all we need to do is:
-
-```cpp
-diff[u]++;
-if (v != 1) diff[parent[v]]--;
-```
-
 ### Updating arbitrary paths
 
-But what if neither of the two nodes is an ancestor of the other?
-
-Well, this is where LCA comes in.
-
-Let $l = \mathrm{LCA}(u,v)$ and $p$ be the parent of $l$.
-
-Observe that every simple path from $u$ to $v$ can be broken into two paths:
-
-- The path from $u$ to $l$.
-- The path from $v$ to $l$.
-
-We already know how to update both of these paths. However, we need to be careful as $l$ belongs to both of them.
-
-Let's consider the same tree again, with all values of $\mathrm{diff}$ initially set to $0$.
-
-Suppose we want to add $1$ to all nodes on the path from $4$ to $6$.
+Every simple path from $u$ to $v$ can be broken into two paths meeting at $l = \mathrm{LCA}(u,v)$. Let $p$ be the parent of $l$.
 
 <div style="display:flex;justify-content:center;margin:1.5rem 0">
   <svg role="img" viewBox="0 0 340 265" width="100%" style="max-width:320px;height:auto" aria-label="Endpoints 4 and 6 have LCA 2, whose parent is 1.">
@@ -150,16 +112,14 @@ Suppose we want to add $1$ to all nodes on the path from $4$ to $6$.
   </svg>
 </div>
 
-Here, $u=4$, $v=6$, $l=2$ and $p=1$.
+Here $u=4$, $v=6$, $l=2$ and $p=1$. We want to count $l$ only once. So let's take the path from $u$ up to $l$ and the path from $v$ up to, but excluding, $l$.
 
-Let's first perform:
+- Starting at $u$, we add $1$ at $u$ and subtract $1$ at $p$.
+- Starting at $v$, we add $1$ at $v$ and subtract $1$ at $l$.
 
-```cpp
-diff[u]++;
-diff[v]++;
-```
+Here's what the subtree sums would look like after each update, starting with all zeroes.
 
-If we were to compute the subtree sums now, we would get:
+**Add $1$ at both endpoints.** Both contributions reach $l$ and its ancestors.
 
 <div style="display:flex;justify-content:center;margin:1.5rem 0">
   <svg role="img" viewBox="0 0 340 250" width="100%" style="max-width:320px;height:auto" aria-label="Nodes 1 and 2 receive two. Nodes 4, 5 and 6 receive one.">
@@ -181,13 +141,7 @@ If we were to compute the subtree sums now, we would get:
   </svg>
 </div>
 
-Observe that $l$ gets a contribution of $2$, as both $u$ and $v$ lie in its subtree. For the same reason, all ancestors of $l$ also get a contribution of $2$.
-
-Since we want to count $l$ only once, let's perform:
-
-```cpp
-diff[l]--;
-```
+**Subtract $1$ at $l$.** This cancels one of the two contributions from $l$ upwards.
 
 <div style="display:flex;justify-content:center;margin:1.5rem 0">
   <svg role="img" viewBox="0 0 340 250" width="100%" style="max-width:320px;height:auto" aria-label="Nodes 1, 2, 4, 5 and 6 each receive one.">
@@ -209,13 +163,7 @@ diff[l]--;
   </svg>
 </div>
 
-Now $l$ gets a contribution of $1$ and so do all its ancestors. But we don't want to add anything to the ancestors of $l$.
-
-So we simply perform:
-
-```cpp
-diff[p]--;
-```
+**Subtract $1$ at $p$.** Only the path $4 \to 2 \to 5 \to 6$ remains.
 
 <div style="display:flex;justify-content:center;margin:1.5rem 0">
   <svg role="img" viewBox="0 0 340 250" width="100%" style="max-width:320px;height:auto" aria-label="Only nodes 4, 2, 5 and 6 receive one.">
@@ -237,121 +185,115 @@ diff[p]--;
   </svg>
 </div>
 
-And we are done! Only the nodes on the path $4 \to 2 \to 5 \to 6$ get a contribution of $1$.
-
-Thus, for every query $(u,v)$, all we need to do is:
-
-```cpp
-int l = lca(u, v);
-
-diff[u]++;
-diff[v]++;
-diff[l]--;
-if (l != 1) diff[parent[l]]--;
-```
-
-Note that this also works when one node is an ancestor of the other, or when $u=v$.
+If $l$ is the root, it has no parent, so we skip the last subtraction.
 
 ### Computing the final answer
 
-Just like in difference arrays, we can perform all the updates first and compute the subtree sums only once at the very end.
+Just like in difference arrays, we can perform the four updates for all queries first and compute the subtree sums once at the very end.
 
-We can compute the subtree sums in the $\mathrm{diff}$ array itself using a single DFS.
+We need to process the children before their parent. We can do this by going through the DFS order in reverse. Finally, $\mathrm{dp}[u]$ gives us the number of paths containing node $u$.
 
-```cpp
-void dfs(int u, int p) {
-    for (int v : adj[u]) {
-        if (v == p) continue;
-        dfs(v, u);
-        diff[u] += diff[v];
-    }
-}
-```
-
-Observe that we add $\mathrm{diff}[v]$ to $\mathrm{diff}[u]$ after the recursive call, as we want to compute the subtree sums of the children first.
-
-Finally, $\mathrm{diff}[u]$ gives us the number of paths containing node $u$.
-
-Preprocessing for binary lifting takes $\mathcal{O}(N\log N)$ time. Each query takes $\mathcal{O}(\log N)$ time to find the LCA and $\mathcal{O}(1)$ time to perform the updates. Computing the subtree sums takes $\mathcal{O}(N)$ time.
+Binary lifting takes $\mathcal{O}(N\log N)$ preprocessing and $\mathcal{O}(\log N)$ per LCA query. The four updates take constant time per query and the final traversal takes $\mathcal{O}(N)$ time.
 
 The overall time complexity is $\mathcal{O}((N+M)\log N)$ and the space complexity is $\mathcal{O}(N\log N)$.
 
 ## Implementation
 
-[Editorial author's implementation](https://cses.fi/paste/7d55602ace4f6c5312ce8eb/)
 ```cpp
-ll LOG = 18;
+#include <bits/stdc++.h>
+using namespace std;
+
+using ll = long long;
+using vll = vector<ll>;
+
+constexpr int LOG = 18;
 ll n;
 vector<vll> par, adj;
-vll dep, a, dp;
-void dfs(ll node = 1, ll p = 0) {
+vll dep, a, dp, order;
+
+void dfs() {
+  stack<ll> st;
+  st.push(1);
+  while (!st.empty()) {
+    ll node = st.top();
+    st.pop();
+    order.push_back(node);
     for (ll v : adj[node]) {
-        if (v != p) {
-            dep[v] = dep[node] + 1;
-            par[v][0] = node;
-            for (ll i = 1; i < LOG; i++) {
-                par[v][i] = par[par[v][i - 1]][i - 1];
-            }
-            dfs(v, node);
-        }
+      if (v == par[node][0])
+        continue;
+      dep[v] = dep[node] + 1;
+      par[v][0] = node;
+      for (int i = 1; i < LOG; i++) {
+        par[v][i] = par[par[v][i - 1]][i - 1];
+      }
+      st.push(v);
     }
+  }
 }
+
 ll lca(ll u, ll v) {
-    if (dep[u] < dep[v]) {
-        swap(u, v);
+  if (dep[u] < dep[v]) {
+    swap(u, v);
+  }
+  ll k = dep[u] - dep[v];
+  for (ll i = LOG - 1; i >= 0; i--) {
+    if (k & (1 << i)) {
+      u = par[u][i];
     }
-    ll k = dep[u] - dep[v];
-    for (ll i = LOG - 1; i >= 0; i--) {
-        if (k & (1 << i)) {
-            u = par[u][i];
-        }
+  }
+  if (u == v)
+    return u;
+  for (ll i = LOG - 1; i >= 0; i--) {
+    if (par[u][i] != par[v][i]) {
+      u = par[u][i];
+      v = par[v][i];
     }
-    if (u == v) return u;
-    for (ll i = LOG - 1; i >= 0; i--) {
-        if (par[u][i] != par[v][i]) {
-            u = par[u][i];
-            v = par[v][i];
-        }
-    }
-    return par[u][0];
+  }
+  return par[u][0];
 }
-void dfs_dp(ll node = 1, ll p = 0) {
-    dp[node] = a[node];
-    for (ll v : adj[node]) {
-        if (v != p) {
-            dfs_dp(v, node);
-            dp[node] += dp[v];
-        }
-    }
+
+void dfs_dp() {
+  dp = a;
+  for (int i = n - 1; i > 0; i--) {
+    ll v = order[i];
+    dp[par[v][0]] += dp[v];
+  }
 }
+
 void solve() {
-    ll m;
-    cin >> n >> m;
-    par.resize(n + 1, vll(LOG));
-    dep.resize(n + 1);
-    a.resize(n + 1);
-    dp.resize(n + 1);
-    adj.resize(n + 1);
-    for (int i = 2; i <= n; i++) {
-        ll u, v;
-        cin >> u >> v;
-        adj[u].pb(v);
-        adj[v].pb(u);
-    }
-    dfs();
-    while (m--) {
-        ll u, v;
-        cin >> u >> v;
-        ll l = lca(u, v);
-        ll p = par[l][0];
-        a[u] += 1;
-        a[v] += 1;
-        a[l] -= 1;
-        if (p != 0) a[p] -= 1;
-    }
-    dfs_dp();
-    for (int i = 1; i <= n; i++) {
-        cout << dp[i] << ' ';
-    }
+  ll m;
+  cin >> n >> m;
+  par.resize(n + 1, vll(LOG));
+  dep.resize(n + 1);
+  a.resize(n + 1);
+  adj.resize(n + 1);
+  for (int i = 2; i <= n; i++) {
+    ll u, v;
+    cin >> u >> v;
+    adj[u].push_back(v);
+    adj[v].push_back(u);
+  }
+  dfs();
+  while (m--) {
+    ll u, v;
+    cin >> u >> v;
+    ll l = lca(u, v);
+    ll p = par[l][0];
+    a[u] += 1;
+    a[v] += 1;
+    a[l] -= 1;
+    if (p != 0)
+      a[p] -= 1;
+  }
+  dfs_dp();
+  for (int i = 1; i <= n; i++) {
+    cout << dp[i] << ' ';
+  }
+}
+
+int main() {
+  ios::sync_with_stdio(false);
+  cin.tie(nullptr);
+  solve();
 }
 ```
