@@ -1,0 +1,6 @@
+{{- $preview := .Site.Params.socialPreview -}}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $preview.title }}">
+<meta name="twitter:description" content="{{ $preview.description }}">
+<meta name="twitter:image" content="{{ $preview.image | absURL }}">
+<meta name="twitter:image:alt" content="{{ $preview.alt }}">
