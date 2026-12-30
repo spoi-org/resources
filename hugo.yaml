@@ -17,6 +17,11 @@ markup:
           inline:
             - ['$', '$']
 params:
+  socialPreview:
+    title: SPOI
+    description: "A free mentorship program for Indian students preparing for the ZCO, INOI, and IOITC with mock contests and mentors who've been through it themselves."
+    image: spoi-social.png
+    alt: "SPOI — Shortest Path to IOI"
   highlight:
     theme:
       light: github-light
