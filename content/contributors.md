@@ -16,3 +16,4 @@ We thank the following people for making this possible:
 - Harish Rusum ([Harish-Rusum](https://github.com/Hairsh-Rusum))
 - Samik Goyal ([Unforgettablepl](https://github.com/Unforgettablepl))
 - Taksh Kothari ([chessing234](https://github.com/chessing234))
+- asphalt ([SmoothAsphaltRoads](https://github.com/SmoothAsphaltRoads))
