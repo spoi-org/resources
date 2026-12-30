@@ -1,6 +1,7 @@
 {{ $pages := where site.RegularPages "Params.editorial.platform" "!=" nil }}
 
-{{ range site.Data.editorials.platforms }}
+{{ $siteData := partial "utils/hugo-compat/site-data.html" . }}
+{{ range $siteData.editorials.platforms }}
   {{ $platform := .name }}
   {{ $platformPages := where $pages "Params.editorial.platform" $platform }}
 
